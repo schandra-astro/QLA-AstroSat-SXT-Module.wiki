@@ -13,15 +13,25 @@ New Updates on Web-based SXT Quick-Look Products Analysis Module
 Date: 09 July 2021 20:00 SAST
 
 Current Module : “**qla_web_prod_ana_v05.py**” 
+
 Version No. : v05
+
 Recent Updates On: 17June 2021
+
 > 
-Developer: Sunil Chandra SAAO, Cape Town
-NWU, Potchefstroom, South Africa
+Developer: Sunil Chandra 
+
+   SAAO, Cape Town
+
+   NWU, Potchefstroom, South Africa
+
 Contact:
+
      - Email: sunilc4astrosat@gmail.com chandra@saao.ac.za
-     - Phone/Mobile: +91 8451913647 (INDIA)
+
+     - Phone/Mobile: +91 8451913647 (INDIA)/
                      +27 637912471(SOUTH AFRICA)
+
 Verifications Conducted by (@ POC, TIFR, Mumbai) : 
         - Sunil Chandra
         - Nilima Kamble
@@ -51,7 +61,7 @@ the webpage
 6. The merged events files, abovementioned science products are also saved for debugging/failsafe run
 of the QLA module
         
-RELEASE NOTE – Soft X-ray Telescope – POC Reference Document
+_RELEASE NOTE – Soft X-ray Telescope – POC Reference Document_
 
 Highlights of release v05:
 
