@@ -1,5 +1,8 @@
 **Quick Look Analysis and Web-Updater : _AstroSat_-SXT**
 `qla_web_prod_ana_v05.py`
+
+[CHECK OFFICIAL POC WEBSITE - Quick Look Products ](www.tifr.res.in/~astrosat_sxt/HTMLOUTDIR/input.html)
+
 > This project is aimed to keep updating the "quick look analysis and web updater module" developed solely for the Soft X-ray telescope payload operation centre (SXT-POC) TIFR Mumbai, serving to the India's first space based multi-wavelength observatory mission "AstroSat". 
 **This project started as part of the developer's main project in 2016 while working as a postdoc @ TIFR during 2014-2017. The later updates were supported generously by Center for Space Research, North West University Potchefstroom Campus as part of its contributions to the SXT team. The recent update "v05" released on 17 June 2021 is partly supported by the developer's postdoctoral funding from the NRF at South African Astronomical Observatory (SAAO)**. 
 
